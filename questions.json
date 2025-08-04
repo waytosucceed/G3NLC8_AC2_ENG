@@ -1,0 +1,222 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/cliff.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/leaf.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/photo.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/sniff.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/laugh.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "gh", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/stiff.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/feather.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/enough.mp3",
+    "options": [
+      {"text": "gh", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/dolphin.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Click the button to hear the word and identify the correct letters used",
+    "Q_sound": "./sound/roof.mp3",
+    "options": [
+      {"text": "f", "audio": ""},
+      {"text": "ff", "audio": ""},
+      {"text": "ph", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> LI_E",
+    "Q_sound": "./sound/life.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> LEA_",
+    "Q_sound": "./sound/leaf.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> _ILOSOPHY",
+    "Q_sound": "./sound/philosophy.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> CU_",
+    "Q_sound": "./sound/cuff.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group: <br>STI_",
+    "Q_sound": "./sound/stiff.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> _ISH",
+    "Q_sound": "./sound/fish.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> BRI_T",
+    "Q_sound": "./sound/bright.mp3",
+    "options": [
+      {"text": "GH", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> CHE_",
+    "Q_sound": "./sound/chef.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> TRO_Y",
+    "Q_sound": "./sound/trophy.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Click the button to hear the word and fill in the blank with the correct letter group:<br> _AIL",
+    "Q_sound": "./sound/fail.mp3",
+    "options": [
+      {"text": "F", "audio": ""},
+      {"text": "FF", "audio": ""},
+      {"text": "PH", "audio": ""}
+    ],
+    "correct": 0
+  }
+]
